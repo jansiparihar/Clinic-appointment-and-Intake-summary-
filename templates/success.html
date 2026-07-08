@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointment Confirmed</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <h2>🏥 Clinic Appointment & Intake System</h2>
+    <div class="navbar-links">
+        <a href="/" class="nav-btn">🏠 Home</a>
+        <a href="/appointment" class="nav-btn">📅 Book Appointment</a>
+        <a href="/dashboard" class="nav-btn">📊 Staff Dashboard</a>
+    </div>
+</nav>
+
+<div class="main">
+    <div class="container success" style="max-width: 800px;">
+        <div class="success-badge">✅</div>
+        
+        <h1>Appointment Confirmed!</h1>
+        <p class="success-message">Your appointment has been registered successfully.</p>
+
+        <!-- Booking Details Card -->
+        <div class="success-details">
+            <h3 style="display: flex; align-items: center; gap: 8px;">
+                <span>📋</span> Booking Reference
+            </h3>
+            
+            <div class="success-grid">
+                <div class="success-item"><strong>👤 Patient Name:</strong> {{name}}</div>
+                <div class="success-item"><strong>🎂 Age / Gender:</strong> {{age}} yrs / {{gender}}</div>
+                <div class="success-item"><strong>📞 Phone Number:</strong> {{phone}}</div>
+                <div class="success-item"><strong>📅 Appointment Date:</strong> {{date}}</div>
+                <div class="success-item"><strong>🕐 Time Slot:</strong> {{time_slot}}</div>
+                <div class="success-item" style="grid-column: 1 / -1;"><strong>👨‍⚕️ Scheduled Doctor:</strong> {{doctor}}</div>
+            </div>
+        </div>
+
+        <!-- AI Intake Review Section -->
+        <div class="ai-summary-patient">
+            <h4 style="text-align: left; font-size: 16px; font-weight: 700;">
+                🧠 Automated Intake Summary
+            </h4>
+            <p style="text-align: left; font-size: 14px; color: #047857; margin-top: 10px; line-height: 1.5;">
+                {{ai_summary}}
+            </p>
+        </div>
+
+        <!-- Missing Information Alert (if any) -->
+        {% if missing_fields %}
+        <div class="alert-card" style="margin-top: 25px;">
+            <h3 style="font-size: 16px; font-weight: 700;">
+                ⚠️ Incomplete Intake Information
+            </h3>
+            <p style="text-align: left; font-size: 13.5px; color: #b45309; margin-bottom: 12px; line-height: 1.4;">
+                Our administrative staff will reach out to collect the following missing details. You can also prepare to share these at the clinic:
+            </p>
+            <ul style="text-align: left; margin-left: 10px;">
+                {% for field in missing_fields %}
+                <li>{{field}}</li>
+                {% endfor %}
+            </ul>
+        </div>
+        {% endif %}
+
+        <!-- Navigation Buttons -->
+        <div class="buttons" style="margin-top: 35px;">
+            <a href="/appointment" class="btn">➕ Book Another</a>
+            <a href="/" class="btn btn-secondary">🏠 Back to Home</a>
+        </div>
+
+        <div class="disclaimer-banner" style="margin-top: 35px; justify-content: center; text-align: center;">
+            <span>🛡️ <strong>Safety Disclaimer:</strong> The automated intake summary is for administrative purposes only. It is NOT a medical diagnosis and should not be used as treatment guidance.</span>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clinic Appointment & Intake Summary System</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f0f4f8, #d9e2ec);
+            color: #102a43;
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 90vh;
+        }
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            max-width: 600px;
+            width: 100%;
+            text-align: center;
+        }
+        h1 {
+            color: #1e3a8a;
+            margin-bottom: 10px;
+        }
+        p {
+            color: #627d98;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+        .btn {
+            display: inline-block;
+            background: #2563eb;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .btn:hover {
+            background: #1d4ed8;
+            transform: translateY(-2px);
+        }
+        .instructions {
+            background: #f0f4f8;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: left;
+            margin-top: 30px;
+            font-family: monospace;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div style="font-size: 60px;">🏥</div>
+        <h1>Clinic Appointment & Intake System</h1>
+        <p>
+            This project is a <strong>Python Flask dynamic web application</strong> containing an SQLite database and AI-powered summarization modules. Static web hosts (like GitHub Pages or Netlify static host) cannot execute Python code.
+        </p>
+        
+        <p>To run this application locally on your machine, follow these instructions:</p>
+
+        <div class="instructions">
+            cd clinic_appointment_system<br>
+            source venv/bin/activate<br>
+            python3 generate_starter_data.py<br>
+            python3 app.py
+        </div>
+        
+        <p style="margin-top: 25px;">
+            Once running, open your local host browser at:<br>
+            <a href="http://127.0.0.1:8000" class="btn" style="margin-top: 10px;">http://127.0.0.1:8000</a>
+        </p>
+    </div>
+</body>
+</html>

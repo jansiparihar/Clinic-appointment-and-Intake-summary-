@@ -1,0 +1,578 @@
+id,appointment_id,symptoms,medical_history,allergies,current_medications,ai_summary,missing_fields,follow_up_draft
+1,1,Mild shortness of breath and chest pressure when climbing stairs. Settles after 5 minutes of rest.,None,None,None,Patient reports symptoms: Mild shortness of breath and chest pressure when climbing stairs. Settles after 5 minutes of rest.. Past Medical History: No significant past medical history reported.. No known allergies. Not currently taking any medications.,"[""Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+2,2,Severe pain and swelling in the left knee after twisting it while running. Unstable to walk on.,Torn meniscus in right knee 3 years ago.,None,None,Patient reports symptoms: Severe pain and swelling in the left knee after twisting it while running. Unstable to walk on.. Past Medical History: Torn meniscus in right knee 3 years ago.. No known allergies. Not currently taking any medications.,"[""Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+3,3,Red itchy patches on the elbows and behind knees since last week. Flaking and dry skin.,"Childhood eczema, seasonal allergies.",Peanuts (anaphylaxis reaction),Over-the-counter hydrocortisone cream occasionally,"Patient reports symptoms: Red itchy patches on the elbows and behind knees since last week. Flaking and dry skin.. Past Medical History: Childhood eczema, seasonal allergies.. Allergic to: Peanuts (anaphylaxis reaction). Current medications: Over-the-counter hydrocortisone cream occasionally.","[""Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+4,4,Acne flare-up on cheeks and jawline,Polycystic Ovary Syndrome (PCOS).,None,Spironolactone 50mg daily,Patient reports symptoms: Acne flare-up on cheeks and jawline. Past Medical History: Polycystic Ovary Syndrome (PCOS).. No known allergies. Current medications: Spironolactone 50mg daily.,"[""Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring)."", ""Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+5,5,Mild shortness of breath and chest pressure when climbing stairs. Settles after 5 minutes of rest.,"Type 2 Diabetes, high cholesterol.",None,Metformin,"Patient reports symptoms: Mild shortness of breath and chest pressure when climbing stairs. Settles after 5 minutes of rest.. Past Medical History: Type 2 Diabetes, high cholesterol.. No known allergies. Current medications: Metformin.","[""Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring)."", ""Dosage or frequency for medication 'Metformin' is not specified (e.g., 50mg daily).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+- Please provide details on: Dosage or frequency for medication 'Metformin' is not specified (e.g., 50mg daily).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+6,6,Severe pain and swelling in the left knee after twisting it while running. Unstable to walk on.,Torn meniscus in right knee 3 years ago.,Aspirin (induces stomach upset),None,Patient reports symptoms: Severe pain and swelling in the left knee after twisting it while running. Unstable to walk on.. Past Medical History: Torn meniscus in right knee 3 years ago.. Allergic to: Aspirin (induces stomach upset). Not currently taking any medications.,"[""Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring)."", ""Specific reaction details for allergy 'Aspirin (induces stomach upset)' are not described (e.g., rash, swelling).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+- Please provide details on: Specific reaction details for allergy 'Aspirin (induces stomach upset)' are not described (e.g., rash, swelling).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+7,7,Chronic lower back pain for 6 months. Radiates down to right buttock. Worse after sitting for long.,"Sedentary job, lumbar strain in 2021.",None,Acetaminophen 500mg occasionally,"Patient reports symptoms: Chronic lower back pain for 6 months. Radiates down to right buttock. Worse after sitting for long.. Past Medical History: Sedentary job, lumbar strain in 2021.. No known allergies. Current medications: Acetaminophen 500mg occasionally.","[""Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+8,8,Red itchy patches on the elbows and behind knees,None,Peanuts (anaphylaxis reaction),Over-the-counter hydrocortisone cream occasionally,Patient reports symptoms: Red itchy patches on the elbows and behind knees. Past Medical History: No significant past medical history reported.. Allergic to: Peanuts (anaphylaxis reaction). Current medications: Over-the-counter hydrocortisone cream occasionally.,"[""Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring)."", ""Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+9,9,Red itchy patches on the elbows and behind knees since last week. Flaking and dry skin.,"Childhood eczema, seasonal allergies.",None,None,"Patient reports symptoms: Red itchy patches on the elbows and behind knees since last week. Flaking and dry skin.. Past Medical History: Childhood eczema, seasonal allergies.. No known allergies. Not currently taking any medications.","[""Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+10,10,"Frequent migraines over the last 3 weeks, occurring 3-4 times a week. Throbbing pain behind left eye.",Migraines since teenage years.,Sulfa drugs,None,"Patient reports symptoms: Frequent migraines over the last 3 weeks, occurring 3-4 times a week. Throbbing pain behind left eye.. Past Medical History: Migraines since teenage years.. Allergic to: Sulfa drugs. Not currently taking any medications.","[""Specific reaction details for allergy 'Sulfa drugs' are not described (e.g., rash, swelling).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Specific reaction details for allergy 'Sulfa drugs' are not described (e.g., rash, swelling).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+11,11,Severe pain and swelling in the left knee after twisting it while running. Unstable to walk on.,None,Aspirin (induces stomach upset),None,Patient reports symptoms: Severe pain and swelling in the left knee after twisting it while running. Unstable to walk on.. Past Medical History: No significant past medical history reported.. Allergic to: Aspirin (induces stomach upset). Not currently taking any medications.,"[""Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring)."", ""Specific reaction details for allergy 'Aspirin (induces stomach upset)' are not described (e.g., rash, swelling).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+- Please provide details on: Specific reaction details for allergy 'Aspirin (induces stomach upset)' are not described (e.g., rash, swelling).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+12,12,Mild shortness of breath and chest pressure when climbing stairs. Settles after 5 minutes of rest.,"Type 2 Diabetes, high cholesterol.",None,"Metformin 500mg twice daily, Atorvastatin 20mg at night","Patient reports symptoms: Mild shortness of breath and chest pressure when climbing stairs. Settles after 5 minutes of rest.. Past Medical History: Type 2 Diabetes, high cholesterol.. No known allergies. Current medications: Metformin 500mg twice daily, Atorvastatin 20mg at night.","[""Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+13,13,Severe pain and swelling in the left knee after twisting it while running. Unstable to walk on.,Torn meniscus in right knee 3 years ago.,Aspirin (induces stomach upset),None,Patient reports symptoms: Severe pain and swelling in the left knee after twisting it while running. Unstable to walk on.. Past Medical History: Torn meniscus in right knee 3 years ago.. Allergic to: Aspirin (induces stomach upset). Not currently taking any medications.,"[""Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring)."", ""Specific reaction details for allergy 'Aspirin (induces stomach upset)' are not described (e.g., rash, swelling).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+- Please provide details on: Specific reaction details for allergy 'Aspirin (induces stomach upset)' are not described (e.g., rash, swelling).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+14,14,Red itchy patches on the elbows and behind knees since last week. Flaking and dry skin.,"Childhood eczema, seasonal allergies.",Peanuts (anaphylaxis reaction),Over-the-counter hydrocortisone cream occasionally,"Patient reports symptoms: Red itchy patches on the elbows and behind knees since last week. Flaking and dry skin.. Past Medical History: Childhood eczema, seasonal allergies.. Allergic to: Peanuts (anaphylaxis reaction). Current medications: Over-the-counter hydrocortisone cream occasionally.","[""Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+15,15,Red itchy patches on the elbows and behind knees since last week. Flaking and dry skin.,"Childhood eczema, seasonal allergies.",Peanuts (anaphylaxis reaction),Over-the-counter hydrocortisone cream occasionally,"Patient reports symptoms: Red itchy patches on the elbows and behind knees since last week. Flaking and dry skin.. Past Medical History: Childhood eczema, seasonal allergies.. Allergic to: Peanuts (anaphylaxis reaction). Current medications: Over-the-counter hydrocortisone cream occasionally.","[""Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+16,16,Severe pain and swelling in the left knee after twisting it while running. Unstable to walk on.,Torn meniscus in right knee 3 years ago.,Aspirin (induces stomach upset),None,Patient reports symptoms: Severe pain and swelling in the left knee after twisting it while running. Unstable to walk on.. Past Medical History: Torn meniscus in right knee 3 years ago.. Allergic to: Aspirin (induces stomach upset). Not currently taking any medications.,"[""Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring)."", ""Specific reaction details for allergy 'Aspirin (induces stomach upset)' are not described (e.g., rash, swelling).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+- Please provide details on: Specific reaction details for allergy 'Aspirin (induces stomach upset)' are not described (e.g., rash, swelling).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+17,17,Red itchy patches on the elbows and behind knees since last week. Flaking and dry skin.,"Childhood eczema, seasonal allergies.",Peanuts (anaphylaxis reaction),None,"Patient reports symptoms: Red itchy patches on the elbows and behind knees since last week. Flaking and dry skin.. Past Medical History: Childhood eczema, seasonal allergies.. Allergic to: Peanuts (anaphylaxis reaction). Not currently taking any medications.","[""Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+18,18,"Stomach burning sensation after eating, accompanied by occasional acid reflux and nausea.",None,Latex,None,"Patient reports symptoms: Stomach burning sensation after eating, accompanied by occasional acid reflux and nausea.. Past Medical History: No significant past medical history reported.. Allergic to: Latex. Not currently taking any medications.","[""Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring)."", ""Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant)."", ""Specific reaction details for allergy 'Latex' are not described (e.g., rash, swelling).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+- Please provide details on: Specific reaction details for allergy 'Latex' are not described (e.g., rash, swelling).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+19,19,"Stomach burning sensation after eating, accompanied by occasional acid reflux and nausea.",None,Latex,Omeprazole 20mg daily,"Patient reports symptoms: Stomach burning sensation after eating, accompanied by occasional acid reflux and nausea.. Past Medical History: No significant past medical history reported.. Allergic to: Latex. Current medications: Omeprazole 20mg daily.","[""Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring)."", ""Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant)."", ""Specific reaction details for allergy 'Latex' are not described (e.g., rash, swelling).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+- Please provide details on: Specific reaction details for allergy 'Latex' are not described (e.g., rash, swelling).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+20,20,Acne flare-up on cheeks and jawline for the past 3 months. Not responding to OTC washes.,Polycystic Ovary Syndrome (PCOS).,None,None,Patient reports symptoms: Acne flare-up on cheeks and jawline for the past 3 months. Not responding to OTC washes.. Past Medical History: Polycystic Ovary Syndrome (PCOS).. No known allergies. Not currently taking any medications.,"[""Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+21,21,"Frequent migraines over the last 3 weeks, occurring 3-4 times a week. Throbbing pain behind left eye.",None,Sulfa drugs,Ibuprofen,"Patient reports symptoms: Frequent migraines over the last 3 weeks, occurring 3-4 times a week. Throbbing pain behind left eye.. Past Medical History: No significant past medical history reported.. Allergic to: Sulfa drugs. Current medications: Ibuprofen.","[""Specific reaction details for allergy 'Sulfa drugs' are not described (e.g., rash, swelling)."", ""Dosage or frequency for medication 'Ibuprofen' is not specified (e.g., 50mg daily).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Specific reaction details for allergy 'Sulfa drugs' are not described (e.g., rash, swelling).
+- Please provide details on: Dosage or frequency for medication 'Ibuprofen' is not specified (e.g., 50mg daily).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+22,22,Red itchy patches on the elbows and behind knees since last week. Flaking and dry skin.,"Childhood eczema, seasonal allergies.",None,Over-the-counter hydrocortisone cream occasionally,"Patient reports symptoms: Red itchy patches on the elbows and behind knees since last week. Flaking and dry skin.. Past Medical History: Childhood eczema, seasonal allergies.. No known allergies. Current medications: Over-the-counter hydrocortisone cream occasionally.","[""Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+23,23,Red itchy patches on the elbows and behind knees since last week. Flaking and dry skin.,"Childhood eczema, seasonal allergies.",None,None,"Patient reports symptoms: Red itchy patches on the elbows and behind knees since last week. Flaking and dry skin.. Past Medical History: Childhood eczema, seasonal allergies.. No known allergies. Not currently taking any medications.","[""Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+24,24,"Stomach burning sensation after eating, accompanied by occasional acid reflux and nausea.",GERD diagnosed in 2024.,Latex,None,"Patient reports symptoms: Stomach burning sensation after eating, accompanied by occasional acid reflux and nausea.. Past Medical History: GERD diagnosed in 2024.. Allergic to: Latex. Not currently taking any medications.","[""Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring)."", ""Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant)."", ""Specific reaction details for allergy 'Latex' are not described (e.g., rash, swelling).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+- Please provide details on: Specific reaction details for allergy 'Latex' are not described (e.g., rash, swelling).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+25,25,"Stomach burning sensation after eating, accompanied by occasional acid reflux and nausea.",GERD diagnosed in 2024.,Latex,None,"Patient reports symptoms: Stomach burning sensation after eating, accompanied by occasional acid reflux and nausea.. Past Medical History: GERD diagnosed in 2024.. Allergic to: Latex. Not currently taking any medications.","[""Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring)."", ""Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant)."", ""Specific reaction details for allergy 'Latex' are not described (e.g., rash, swelling).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+- Please provide details on: Specific reaction details for allergy 'Latex' are not described (e.g., rash, swelling).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+26,26,Mild shortness of breath and chest pressure when climbing stairs. Settles after 5 minutes of rest.,"Type 2 Diabetes, high cholesterol.",None,"Metformin 500mg twice daily, Atorvastatin 20mg at night","Patient reports symptoms: Mild shortness of breath and chest pressure when climbing stairs. Settles after 5 minutes of rest.. Past Medical History: Type 2 Diabetes, high cholesterol.. No known allergies. Current medications: Metformin 500mg twice daily, Atorvastatin 20mg at night.","[""Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+27,27,Acne flare-up on cheeks and jawline for the past 3 months. Not responding to OTC washes.,Polycystic Ovary Syndrome (PCOS).,None,Spironolactone,Patient reports symptoms: Acne flare-up on cheeks and jawline for the past 3 months. Not responding to OTC washes.. Past Medical History: Polycystic Ovary Syndrome (PCOS).. No known allergies. Current medications: Spironolactone.,"[""Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant)."", ""Dosage or frequency for medication 'Spironolactone' is not specified (e.g., 50mg daily).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+- Please provide details on: Dosage or frequency for medication 'Spironolactone' is not specified (e.g., 50mg daily).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+28,28,"Frequent migraines over the last 3 weeks, occurring 3-4 times a week. Throbbing pain behind left eye.",None,Sulfa drugs,None,"Patient reports symptoms: Frequent migraines over the last 3 weeks, occurring 3-4 times a week. Throbbing pain behind left eye.. Past Medical History: No significant past medical history reported.. Allergic to: Sulfa drugs. Not currently taking any medications.","[""Specific reaction details for allergy 'Sulfa drugs' are not described (e.g., rash, swelling).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Specific reaction details for allergy 'Sulfa drugs' are not described (e.g., rash, swelling).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+29,29,Severe pain and swelling in the left knee after twisting it while running. Unstable to walk on.,Torn meniscus in right knee 3 years ago.,None,None,Patient reports symptoms: Severe pain and swelling in the left knee after twisting it while running. Unstable to walk on.. Past Medical History: Torn meniscus in right knee 3 years ago.. No known allergies. Not currently taking any medications.,"[""Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+30,30,Mild shortness of breath and chest pressure when climbing stairs. Settles after 5 minutes of rest.,"Type 2 Diabetes, high cholesterol.",None,"Metformin 500mg twice daily, Atorvastatin 20mg at night","Patient reports symptoms: Mild shortness of breath and chest pressure when climbing stairs. Settles after 5 minutes of rest.. Past Medical History: Type 2 Diabetes, high cholesterol.. No known allergies. Current medications: Metformin 500mg twice daily, Atorvastatin 20mg at night.","[""Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+31,31,Persistent dry cough and mild fever of 100.2F for the past 5 days. Sore throat is getting worse.,"Hypertension, mild childhood asthma.",Penicillin (causes severe skin rashes),Lisinopril,"Patient reports symptoms: Persistent dry cough and mild fever of 100.2F for the past 5 days. Sore throat is getting worse.. Past Medical History: Hypertension, mild childhood asthma.. Allergic to: Penicillin (causes severe skin rashes). Current medications: Lisinopril.","[""Dosage or frequency for medication 'Lisinopril' is not specified (e.g., 50mg daily).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Dosage or frequency for medication 'Lisinopril' is not specified (e.g., 50mg daily).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+32,32,Palpitations and irregular heartbeats. Feels like my heart skips a beat. Occurs mostly at night.,Anxiety disorder.,None,Sertraline,Patient reports symptoms: Palpitations and irregular heartbeats. Feels like my heart skips a beat. Occurs mostly at night.. Past Medical History: Anxiety disorder.. No known allergies. Current medications: Sertraline.,"[""Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring)."", ""Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant)."", ""Dosage or frequency for medication 'Sertraline' is not specified (e.g., 50mg daily).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+- Please provide details on: Dosage or frequency for medication 'Sertraline' is not specified (e.g., 50mg daily).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+33,33,Severe pain and swelling in the left knee after twisting it while running. Unstable to walk on.,Torn meniscus in right knee 3 years ago.,None,None,Patient reports symptoms: Severe pain and swelling in the left knee after twisting it while running. Unstable to walk on.. Past Medical History: Torn meniscus in right knee 3 years ago.. No known allergies. Not currently taking any medications.,"[""Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+34,34,Acne flare-up on cheeks and jawline for the past 3 months. Not responding to OTC washes.,Polycystic Ovary Syndrome (PCOS).,None,Spironolactone,Patient reports symptoms: Acne flare-up on cheeks and jawline for the past 3 months. Not responding to OTC washes.. Past Medical History: Polycystic Ovary Syndrome (PCOS).. No known allergies. Current medications: Spironolactone.,"[""Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant)."", ""Dosage or frequency for medication 'Spironolactone' is not specified (e.g., 50mg daily).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+- Please provide details on: Dosage or frequency for medication 'Spironolactone' is not specified (e.g., 50mg daily).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+35,35,Acne flare-up on cheeks and jawline for the past 3 months. Not responding to OTC washes.,Polycystic Ovary Syndrome (PCOS).,None,Spironolactone 50mg daily,Patient reports symptoms: Acne flare-up on cheeks and jawline for the past 3 months. Not responding to OTC washes.. Past Medical History: Polycystic Ovary Syndrome (PCOS).. No known allergies. Current medications: Spironolactone 50mg daily.,"[""Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+36,36,Chronic lower back pain for 6 months. Radiates down to right buttock. Worse after sitting for long.,None,None,Acetaminophen 500mg occasionally,Patient reports symptoms: Chronic lower back pain for 6 months. Radiates down to right buttock. Worse after sitting for long.. Past Medical History: No significant past medical history reported.. No known allergies. Current medications: Acetaminophen 500mg occasionally.,"[""Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+37,37,Palpitations and irregular heartbeats. Feels like my heart skips a beat. Occurs mostly at night.,Anxiety disorder.,None,None,Patient reports symptoms: Palpitations and irregular heartbeats. Feels like my heart skips a beat. Occurs mostly at night.. Past Medical History: Anxiety disorder.. No known allergies. Not currently taking any medications.,"[""Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring)."", ""Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+38,38,Chronic lower back pain for 6 months. Radiates down to right buttock. Worse after sitting for long.,"Sedentary job, lumbar strain in 2021.",None,None,"Patient reports symptoms: Chronic lower back pain for 6 months. Radiates down to right buttock. Worse after sitting for long.. Past Medical History: Sedentary job, lumbar strain in 2021.. No known allergies. Not currently taking any medications.","[""Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+39,39,Red itchy patches on the elbows and behind knees since last week. Flaking and dry skin.,"Childhood eczema, seasonal allergies.",None,Over-the-counter hydrocortisone cream occasionally,"Patient reports symptoms: Red itchy patches on the elbows and behind knees since last week. Flaking and dry skin.. Past Medical History: Childhood eczema, seasonal allergies.. No known allergies. Current medications: Over-the-counter hydrocortisone cream occasionally.","[""Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).""]","Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team"
+40,40,Persistent dry cough and mild fever of 100.2F for the past 5 days. Sore throat is getting worse.,"Hypertension, mild childhood asthma.",Penicillin (causes severe skin rashes),Lisinopril 10mg daily,"Patient reports symptoms: Persistent dry cough and mild fever of 100.2F for the past 5 days. Sore throat is getting worse.. Past Medical History: Hypertension, mild childhood asthma.. Allergic to: Penicillin (causes severe skin rashes). Current medications: Lisinopril 10mg daily.",[],"Subject: Appointment Intake Completed
+
+Dear Patient,
+
+Thank you for booking an appointment with us. We have received your medical intake form, and all details look complete.
+
+No further actions are required. Please arrive 15 minutes prior to your slot.
+
+Best regards,
+Clinic Intake Team"

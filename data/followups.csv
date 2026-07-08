@@ -1,0 +1,578 @@
+id,appointment_id,draft_email,sent_status
+1,1,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+2,2,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+3,3,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+4,4,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+5,5,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+- Please provide details on: Dosage or frequency for medication 'Metformin' is not specified (e.g., 50mg daily).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+6,6,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+- Please provide details on: Specific reaction details for allergy 'Aspirin (induces stomach upset)' are not described (e.g., rash, swelling).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+7,7,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+8,8,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+9,9,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+10,10,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Specific reaction details for allergy 'Sulfa drugs' are not described (e.g., rash, swelling).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+11,11,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+- Please provide details on: Specific reaction details for allergy 'Aspirin (induces stomach upset)' are not described (e.g., rash, swelling).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+12,12,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+13,13,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+- Please provide details on: Specific reaction details for allergy 'Aspirin (induces stomach upset)' are not described (e.g., rash, swelling).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+14,14,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+15,15,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+16,16,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+- Please provide details on: Specific reaction details for allergy 'Aspirin (induces stomach upset)' are not described (e.g., rash, swelling).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+17,17,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+18,18,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+- Please provide details on: Specific reaction details for allergy 'Latex' are not described (e.g., rash, swelling).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+19,19,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+- Please provide details on: Specific reaction details for allergy 'Latex' are not described (e.g., rash, swelling).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+20,20,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+21,21,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Specific reaction details for allergy 'Sulfa drugs' are not described (e.g., rash, swelling).
+- Please provide details on: Dosage or frequency for medication 'Ibuprofen' is not specified (e.g., 50mg daily).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+22,22,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+23,23,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+24,24,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+- Please provide details on: Specific reaction details for allergy 'Latex' are not described (e.g., rash, swelling).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+25,25,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+- Please provide details on: Specific reaction details for allergy 'Latex' are not described (e.g., rash, swelling).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+26,26,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+27,27,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+- Please provide details on: Dosage or frequency for medication 'Spironolactone' is not specified (e.g., 50mg daily).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+28,28,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Specific reaction details for allergy 'Sulfa drugs' are not described (e.g., rash, swelling).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+29,29,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+30,30,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Sent
+31,31,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Dosage or frequency for medication 'Lisinopril' is not specified (e.g., 50mg daily).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+32,32,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+- Please provide details on: Dosage or frequency for medication 'Sertraline' is not specified (e.g., 50mg daily).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+33,33,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+34,34,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+- Please provide details on: Dosage or frequency for medication 'Spironolactone' is not specified (e.g., 50mg daily).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Sent
+35,35,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+36,36,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+37,37,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Onset or duration of symptoms is not specified (e.g., how many days/weeks it has been occurring).
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+38,38,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+39,39,"Subject: Pre-Visit Information Needed for Your Appointment
+
+Dear Patient,
+
+Thank you for booking an appointment with us.
+
+To help your doctor prepare for your visit, could you please provide the following additional details:
+
+- Please provide details on: Severity or specific description of the pain/discomfort is missing (e.g. sharp, mild, constant).
+
+You can reply directly to this email or call our front desk to update your intake record.
+
+Best regards,
+Clinic Intake Team",Draft
+40,40,"Subject: Appointment Intake Completed
+
+Dear Patient,
+
+Thank you for booking an appointment with us. We have received your medical intake form, and all details look complete.
+
+No further actions are required. Please arrive 15 minutes prior to your slot.
+
+Best regards,
+Clinic Intake Team",Sent

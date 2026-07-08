@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clinic Appointment & Intake Summary System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <h2>🏥 Clinic Appointment & Intake System</h2>
+    <div class="navbar-links">
+        <a href="/" class="nav-btn active">🏠 Home</a>
+        <a href="/appointment" class="nav-btn">📅 Book Appointment</a>
+        <a href="/dashboard" class="nav-btn">📊 Staff Dashboard</a>
+    </div>
+</nav>
+
+<div class="main">
+    <div class="container" style="max-width: 900px; padding: 50px;">
+        <div class="success-badge" style="background: var(--primary-bg); color: var(--primary); font-size: 36px; width: 90px; height: 90px; margin-bottom: 20px;">
+            🏥
+        </div>
+
+        <h1>Clinic Appointment & Intake Summary</h1>
+        <p class="subtitle">
+            Streamlining scheduling, medical intake, and administrative analysis for better patient care.
+        </p>
+
+        <div class="landing-grid">
+            <!-- Patient Path -->
+            <div class="landing-card">
+                <div>
+                    <div class="landing-icon">📋</div>
+                    <h3>For Patients</h3>
+                    <p>Schedule your clinic visit online and pre-fill your medical intake form to minimize wait times.</p>
+                </div>
+                <a href="/appointment" class="btn" style="width: 100%;">Book Appointment</a>
+            </div>
+
+            <!-- Doctor Path -->
+            <div class="landing-card">
+                <div>
+                    <div class="landing-icon">👩‍⚕️</div>
+                    <h3>For Staff & Doctors</h3>
+                    <p>Access the clinic dashboard to manage appointments, review AI-summarized patient intakes, and track follow-ups.</p>
+                </div>
+                <a href="/dashboard" class="btn btn-secondary" style="width: 100%;">Staff Dashboard</a>
+            </div>
+        </div>
+
+        <div class="disclaimer-banner" style="margin-top: 40px; justify-content: center; text-align: center;">
+            <span>🛡️ <strong>Security & Compliance:</strong> Patient health information is handled securely. AI summaries are strictly for administrative review.</span>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

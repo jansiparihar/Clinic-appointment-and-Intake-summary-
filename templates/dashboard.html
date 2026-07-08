@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clinic Staff Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="dashboard-body">
+
+<nav class="navbar">
+    <h2>🏥 Clinic Appointment & Intake System</h2>
+    <div class="navbar-links">
+        <a href="/" class="nav-btn">🏠 Home</a>
+        <a href="/appointment" class="nav-btn">📅 Book Appointment</a>
+        <a href="/dashboard" class="nav-btn active">📊 Staff Dashboard</a>
+    </div>
+</nav>
+
+<div class="main" style="align-items: flex-start; padding: 25px 0;">
+    <div class="dashboard-container">
+        
+        <!-- Dashboard Stats Row -->
+        <div class="stats-row">
+            <div class="stat-card total">
+                <div class="stat-info">
+                    <h4>Total Appointments</h4>
+                    <p id="stat-total">{{stats.total}}</p>
+                </div>
+                <div class="stat-icon">📅</div>
+            </div>
+            <div class="stat-card pending">
+                <div class="stat-info">
+                    <h4>Pending Reviews</h4>
+                    <p id="stat-pending">{{stats.pending}}</p>
+                </div>
+                <div class="stat-icon">⏳</div>
+            </div>
+            <div class="stat-card high-priority">
+                <div class="stat-info">
+                    <h4>Missing Fields</h4>
+                    <p id="stat-high">{{stats.high_priority}}</p>
+                </div>
+                <div class="stat-icon">⚠️</div>
+            </div>
+            <div class="stat-card completed">
+                <div class="stat-info">
+                    <h4>Completed</h4>
+                    <p id="stat-completed">{{stats.completed}}</p>
+                </div>
+                <div class="stat-icon">✅</div>
+            </div>
+        </div>
+
+        <!-- Doctor Schedule View -->
+        <div class="schedule-card" id="schedule-card">
+            <div class="schedule-card-header">
+                <div class="schedule-title">
+                    <span class="schedule-icon">🗓️</span>
+                    <div>
+                        <h3>Doctor Schedule View</h3>
+                        <p>30-minute slots &mdash; Mon to Fri &mdash; 10:00 AM to 5:00 PM</p>
+                    </div>
+                </div>
+                <div class="schedule-controls">
+                    <div class="ctrl-group">
+                        <label for="cal-doctor">👨‍⚕️ Doctor</label>
+                        <select id="cal-doctor">
+                            <option value="">-- Select Doctor --</option>
+                            <option value="Dr. Anil Sharma – General Physician">Dr. Anil Sharma – General Physician</option>
+                            <option value="Dr. Priya Nair – General Physician">Dr. Priya Nair – General Physician</option>
+                            <option value="Dr. Rajesh Mehta – Cardiologist">Dr. Rajesh Mehta – Cardiologist</option>
+                            <option value="Dr. Sunita Kapoor – Cardiologist">Dr. Sunita Kapoor – Cardiologist</option>
+                            <option value="Dr. Harpreet Singh – Orthopedic Surgeon">Dr. Harpreet Singh – Orthopedic Surgeon</option>
+                            <option value="Dr. Kavita Joshi – Orthopedic Surgeon">Dr. Kavita Joshi – Orthopedic Surgeon</option>
+                            <option value="Dr. Sneha Patel – Dermatologist">Dr. Sneha Patel – Dermatologist</option>
+                            <option value="Dr. Vikram Rao – Neurologist">Dr. Vikram Rao – Neurologist</option>
+                            <option value="Dr. Meena Iyer – Pediatrician">Dr. Meena Iyer – Pediatrician</option>
+                            <option value="Dr. Arjun Verma – Dentist">Dr. Arjun Verma – Dentist</option>
+                        </select>
+                    </div>
+                    <div class="ctrl-group">
+                        <label for="cal-date">📅 Date</label>
+                        <input type="date" id="cal-date" />
+                    </div>
+                    <button class="btn btn-refresh" id="cal-refresh-btn" onclick="loadSlots()" disabled>↻ Refresh</button>
+                </div>
+            </div>
+
+            <div class="schedule-body" id="schedule-body">
+                <!-- Legend -->
+                <div class="slot-legend">
+                    <span class="legend-item free">🟢 Free</span>
+                    <span class="legend-item booked">🔴 Booked</span>
+                    <span class="legend-item closed">⬜ Clinic Closed</span>
+                    <span class="legend-tip">Click a booked slot to highlight the appointment →</span>
+                </div>
+
+                <!-- Slot Grid -->
+                <div class="slots-grid" id="slots-grid">
+                    <div class="slot-placeholder">
+                        <div class="placeholder-icon">🏥</div>
+                        <p>Select a doctor and date above to view availability.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Split Grid Layout -->
+        <div class="dashboard-grid">
+            
+            <!-- Left panel: Scrollable Appointments list -->
+            <div class="list-panel">
+                <div class="panel-header">
+                    <h3>Appointments Review</h3>
+                    <div class="search-box">
+                        <input type="text" id="search-input" placeholder="🔍 Search patient..." style="padding: 10px 14px;">
+                        <select id="doctor-filter" style="padding: 10px; width: 140px; font-size: 13px;">
+                            <option value="">All Doctors</option>
+                            <option value="Sharma">Dr. Sharma</option>
+                            <option value="Nair">Dr. Nair</option>
+                            <option value="Mehta">Dr. Mehta</option>
+                            <option value="Kapoor">Dr. Kapoor</option>
+                            <option value="Singh">Dr. Singh</option>
+                            <option value="Joshi">Dr. Joshi</option>
+                            <option value="Patel">Dr. Patel</option>
+                            <option value="Rao">Dr. Rao</option>
+                            <option value="Iyer">Dr. Iyer</option>
+                            <option value="Verma">Dr. Verma</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="appointment-list" id="appointment-list-container">
+                    {% for app in appointments %}
+                    <div class="appointment-item" 
+                         data-id="{{app.id}}" 
+                         data-name="{{app.patient_name | lower}}" 
+                         data-doctor="{{app.doctor | lower}}"
+                         data-status="{{app.status}}"
+                         onclick="selectAppointment('{{app.id}}', this)">
+                        
+                        <div class="appointment-item-header">
+                            <span class="patient-name-title">{{app.patient_name}}</span>
+                            <span class="badge {{app.status | lower | replace(' ', '-')}}">{{app.status}}</span>
+                        </div>
+                        <div class="appointment-item-doctor">👨‍⚕️ {{app.doctor.split(' - ')[0]}}</div>
+                        
+                        <div class="appointment-item-footer">
+                            <span>📅 {{app.date}}</span>
+                            {% if app.has_missing %}
+                            <span class="badge alert-flag">⚠️ Gaps Found</span>
+                            {% endif %}
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+
+            <!-- Right panel: Selected appointment details -->
+            <div class="detail-panel" id="appointment-detail-container">
+                <div class="empty-detail-state">
+                    <div class="empty-detail-icon">📋</div>
+                    <h3>No Appointment Selected</h3>
+                    <p>Select an appointment from the left list to review detailed medical intake and AI-generated summaries.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+<script>
+    // ─── Live Search and Filtering ───────────────────────────────────────────
+    const searchInput = document.getElementById("search-input");
+    const doctorFilter = document.getElementById("doctor-filter");
+    const appointmentItems = document.querySelectorAll(".appointment-item");
+
+    function filterAppointments() {
+        const query = searchInput.value.toLowerCase().trim();
+        const docQuery = doctorFilter.value.toLowerCase();
+
+        appointmentItems.forEach(item => {
+            const name = item.getAttribute("data-name");
+            const doctor = item.getAttribute("data-doctor");
+            const matchesSearch = name.includes(query);
+            const matchesDoctor = !docQuery || doctor.includes(docQuery);
+            item.style.display = (matchesSearch && matchesDoctor) ? "block" : "none";
+        });
+    }
+
+    searchInput.addEventListener("input", filterAppointments);
+    doctorFilter.addEventListener("change", filterAppointments);
+
+    // ─── AJAX: Fetch appointment details ────────────────────────────────────
+    function selectAppointment(appId, element) {
+        document.querySelectorAll(".appointment-item").forEach(item => item.classList.remove("active"));
+        element.classList.add("active");
+
+        const container = document.getElementById("appointment-detail-container");
+        container.innerHTML = `
+            <div class="empty-detail-state">
+                <div style="font-size: 28px; animation: spin 1s linear infinite;">⏳</div>
+                <h3 style="margin-top: 15px;">Loading details...</h3>
+            </div>
+        `;
+
+        fetch(`/api/appointment/${appId}`)
+            .then(res => { if (!res.ok) throw new Error("Failed to fetch"); return res.json(); })
+            .then(data => renderAppointmentDetails(data))
+            .catch(err => {
+                container.innerHTML = `
+                    <div class="empty-detail-state">
+                        <div class="empty-detail-icon" style="color:var(--danger);">❌</div>
+                        <h3>Error Loading Details</h3><p>${err.message}</p>
+                    </div>`;
+            });
+    }
+
+    function renderAppointmentDetails(data) {
+        const container = document.getElementById("appointment-detail-container");
+        let missingFieldsHtml = "";
+        if (data.missing_fields && data.missing_fields.length > 0) {
+            const listItems = data.missing_fields.map(f => `<li>${f}</li>`).join("");
+            missingFieldsHtml = `
+                <div class="alert-card">
+                    <h3>⚠️ AI Missing Information Flags</h3>
+                    <ul>${listItems}</ul>
+                </div>`;
+        }
+        const isSent = data.sent_status === "Sent";
+        const emailStatusText = isSent ? "✅ Sent" : "✉️ Mark Sent";
+        const emailBtnClass = isSent ? "btn-secondary" : "";
+        const emailBtnDisabled = isSent ? "disabled" : "";
+
+        container.innerHTML = `
+            <div class="detail-header">
+                <div class="detail-title">
+                    <h2>${data.patient_name}</h2>
+                    <div class="detail-meta">
+                        <span>🎂 ${data.patient_age} yrs (${data.patient_gender})</span>
+                        <span>📞 ${data.patient_phone}</span>
+                    </div>
+                    <div style="font-size:13.5px;margin-top:10px;color:var(--text-muted);">
+                        📅 Scheduled Slot: <strong>${data.date}</strong> | 👨‍⚕️ ${data.doctor}
+                    </div>
+                </div>
+                <div class="detail-actions">
+                    <label style="margin-bottom:0;font-size:12.5px;font-weight:700;">Status:</label>
+                    <select id="status-updater" onchange="updateAppointmentStatus(${data.id},this.value)" style="width:160px;padding:10px;">
+                        <option value="Pending Review" ${data.status==='Pending Review'?'selected':''}>Pending Review</option>
+                        <option value="Confirmed" ${data.status==='Confirmed'?'selected':''}>Confirmed</option>
+                        <option value="Completed" ${data.status==='Completed'?'selected':''}>Completed</option>
+                        <option value="Cancelled" ${data.status==='Cancelled'?'selected':''}>Cancelled</option>
+                    </select>
+                </div>
+            </div>
+            <div class="detail-content">
+                <div class="info-section-grid">
+                    <div class="info-box"><h4><span>📋</span> Symptoms</h4><p>${data.symptoms||"None"}</p></div>
+                    <div class="info-box"><h4><span>📜</span> Medical History</h4><p>${data.medical_history||"None"}</p></div>
+                    <div class="info-box"><h4><span>🚫</span> Allergies</h4><p>${data.allergies||"None"}</p></div>
+                    <div class="info-box"><h4><span>💊</span> Current Medications</h4><p>${data.current_medications||"None"}</p></div>
+                </div>
+                <div class="ai-highlight-card">
+                    <h3>🧠 AI Clinical Summary</h3>
+                    <p>${data.ai_summary||"No summary generated."}</p>
+                </div>
+                ${missingFieldsHtml}
+                <div class="followup-card">
+                    <h3>✉️ Follow-up Communication Draft</h3>
+                    <div class="email-draft-box" id="email-draft-content">${data.draft_email}</div>
+                    <div class="followup-actions">
+                        <button class="btn btn-secondary" onclick="copyEmailDraft()" id="btn-copy">📋 Copy Draft</button>
+                        <button class="btn btn-success ${emailBtnClass}" onclick="sendFollowup(${data.id})" id="btn-send-followup" ${emailBtnDisabled}>
+                            ${emailStatusText}
+                        </button>
+                    </div>
+                </div>
+                <div class="disclaimer-banner">
+                    <span>🛡️ <strong>Safety Disclaimer:</strong> Automated summaries are purely administrative. Under no circumstances should they be interpreted as clinical diagnoses or treatment recipes.</span>
+                </div>
+            </div>
+        `;
+    }
+
+    function updateAppointmentStatus(appId, newStatus) {
+        fetch(`/api/appointment/${appId}/status`, {
+            method: "POST",
+            headers: {"Content-Type": "application/json"},
+            body: JSON.stringify({ status: newStatus })
+        })
+        .then(res => res.json())
+        .then(data => {
+            if (data.success) {
+                const item = document.querySelector(`.appointment-item[data-id="${appId}"]`);
+                if (item) {
+                    item.setAttribute("data-status", newStatus);
+                    const badge = item.querySelector(".badge:not(.alert-flag)");
+                    if (badge) {
+                        badge.className = `badge ${newStatus.toLowerCase().replace(' ','-')}`;
+                        badge.innerText = newStatus;
+                    }
+                }
+                recalculateStats();
+            } else { alert("Failed to update status."); }
+        });
+    }
+
+    function sendFollowup(appId) {
+        const btn = document.getElementById("btn-send-followup");
+        btn.innerText = "Sending..."; btn.disabled = true;
+        fetch(`/api/followup/${appId}/send`, { method: "POST" })
+        .then(res => res.json())
+        .then(data => {
+            if (data.success) {
+                btn.innerText = "✅ Sent";
+                btn.className = "btn btn-success btn-secondary";
+            } else { btn.innerText = "✉️ Mark Sent"; btn.disabled = false; alert("Failed."); }
+        });
+    }
+
+    function copyEmailDraft() {
+        const text = document.getElementById("email-draft-content").innerText;
+        navigator.clipboard.writeText(text).then(() => {
+            const btn = document.getElementById("btn-copy");
+            const orig = btn.innerHTML;
+            btn.innerHTML = "✅ Copied!";
+            setTimeout(() => btn.innerHTML = orig, 2000);
+        });
+    }
+
+    function recalculateStats() {
+        const items = document.querySelectorAll(".appointment-item");
+        let total = items.length, pending = 0, completed = 0, highPriority = 0;
+        items.forEach(item => {
+            const s = item.getAttribute("data-status");
+            if (s === "Pending Review") pending++;
+            if (s === "Completed") completed++;
+            if (item.querySelector(".alert-flag")) highPriority++;
+        });
+        document.getElementById("stat-total").innerText = total;
+        document.getElementById("stat-pending").innerText = pending;
+        document.getElementById("stat-completed").innerText = completed;
+        document.getElementById("stat-high").innerText = highPriority;
+    }
+
+    // ─── Doctor Schedule Calendar ────────────────────────────────────────────
+    const calDoctor = document.getElementById("cal-doctor");
+    const calDate   = document.getElementById("cal-date");
+    const slotsGrid = document.getElementById("slots-grid");
+    const refreshBtn = document.getElementById("cal-refresh-btn");
+
+    // Default date to today
+    const todayISO = new Date().toISOString().split("T")[0];
+    calDate.value = todayISO;
+
+    function enableRefresh() {
+        refreshBtn.disabled = !(calDoctor.value && calDate.value);
+    }
+    calDoctor.addEventListener("change", () => { enableRefresh(); if (calDoctor.value && calDate.value) loadSlots(); });
+    calDate.addEventListener("change",   () => { enableRefresh(); if (calDoctor.value && calDate.value) loadSlots(); });
+
+    function showSlotSkeleton() {
+        const rows = Array.from({length: 14}, (_, i) => `
+            <div class="slot-row skeleton">
+                <div class="slot-time skeleton-bar" style="width:55px;"></div>
+                <div class="slot-status-bar skeleton-bar" style="width:${120 + (i % 3)*40}px;"></div>
+            </div>
+        `).join("");
+        slotsGrid.innerHTML = rows;
+    }
+
+    function loadSlots() {
+        const doctor = calDoctor.value;
+        const date   = calDate.value;
+        if (!doctor || !date) return;
+
+        showSlotSkeleton();
+
+        fetch(`/api/slots?doctor=${encodeURIComponent(doctor)}&date=${date}`)
+            .then(res => res.json())
+            .then(data => renderSlots(data))
+            .catch(() => {
+                slotsGrid.innerHTML = `<div class="slot-error">❌ Failed to load slots. Is the server running?</div>`;
+            });
+    }
+
+    function renderSlots(data) {
+        if (data.clinic_closed) {
+            slotsGrid.innerHTML = `
+                <div class="slot-closed-msg">
+                    <span class="closed-icon">🔒</span>
+                    <strong>Clinic Closed</strong>
+                    <p>${data.reason}</p>
+                </div>`;
+            return;
+        }
+
+        if (!data.slots || data.slots.length === 0) {
+            slotsGrid.innerHTML = `<div class="slot-placeholder"><p>No slot data available.</p></div>`;
+            return;
+        }
+
+        const rows = data.slots.map(slot => {
+            const [hStr, mStr] = slot.time.split(":");
+            const h = parseInt(hStr), m = parseInt(mStr);
+            const suffix = h >= 12 ? "PM" : "AM";
+            const h12 = h > 12 ? h - 12 : (h === 0 ? 12 : h);
+            const displayTime = `${h12}:${mStr} ${suffix}`;
+
+            if (slot.status === "booked") {
+                const statusCls = slot.appt_status === "Confirmed" ? "status-confirmed" :
+                                  slot.appt_status === "Completed" ? "status-completed" : "status-pending";
+                return `
+                    <div class="slot-row booked" onclick="highlightAppointment(${slot.appointment_id})" title="Click to view appointment">
+                        <div class="slot-time">
+                            <span class="time-label">${displayTime}</span>
+                        </div>
+                        <div class="slot-pill booked-pill">
+                            <span class="slot-dot booked-dot"></span>
+                            <span class="slot-patient">${slot.patient}</span>
+                            <span class="slot-appt-status ${statusCls}">${slot.appt_status}</span>
+                        </div>
+                        <span class="slot-click-hint">→ View</span>
+                    </div>`;
+            } else {
+                return `
+                    <div class="slot-row free">
+                        <div class="slot-time">
+                            <span class="time-label">${displayTime}</span>
+                        </div>
+                        <div class="slot-pill free-pill">
+                            <span class="slot-dot free-dot"></span>
+                            <span>Available</span>
+                        </div>
+                    </div>`;
+            }
+        }).join("");
+
+        slotsGrid.innerHTML = rows;
+
+        // Summary badges
+        const bookedCount = data.slots.filter(s => s.status === "booked").length;
+        const freeCount   = data.slots.length - bookedCount;
+        const existing = document.getElementById("slot-summary");
+        if (existing) existing.remove();
+        const summary = document.createElement("div");
+        summary.id = "slot-summary";
+        summary.className = "slot-summary";
+        summary.innerHTML = `
+            <span class="sum-badge booked-sum">${bookedCount} Booked</span>
+            <span class="sum-badge free-sum">${freeCount} Free</span>
+            <span class="sum-total">of ${data.slots.length} slots total</span>`;
+        slotsGrid.prepend(summary);
+    }
+
+    function highlightAppointment(appId) {
+        // Show the appointment list item
+        const item = document.querySelector(`.appointment-item[data-id="${appId}"]`);
+        if (!item) return;
+        // Reset filters so the item is visible
+        searchInput.value = "";
+        doctorFilter.value = "";
+        filterAppointments();
+        // Highlight and scroll to item
+        document.querySelectorAll(".appointment-item").forEach(el => el.classList.remove("active"));
+        item.classList.add("active");
+        item.scrollIntoView({ behavior: "smooth", block: "center" });
+        // Load details in right panel
+        selectAppointment(appId, item);
+        // Briefly flash the item
+        item.style.transition = "box-shadow 0.3s";
+        item.style.boxShadow = "0 0 0 3px #6c63ff";
+        setTimeout(() => item.style.boxShadow = "", 1500);
+    }
+</script>
+
+<style>
+    @keyframes spin {
+        0%   { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+    }
+
+    /* ── Schedule Card ─────────────────────────────────────────────────────── */
+    .schedule-card {
+        background: linear-gradient(135deg, rgba(108,99,255,0.07) 0%, rgba(0,212,255,0.05) 100%);
+        border: 1px solid rgba(108,99,255,0.18);
+        border-radius: 18px;
+        margin-bottom: 28px;
+        overflow: hidden;
+        backdrop-filter: blur(6px);
+        box-shadow: 0 4px 24px rgba(108,99,255,0.10);
+    }
+
+    .schedule-card-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 16px;
+        padding: 22px 28px;
+        border-bottom: 1px solid rgba(108,99,255,0.12);
+        background: rgba(108,99,255,0.05);
+    }
+
+    .schedule-title {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+    }
+    .schedule-icon {
+        font-size: 32px;
+        line-height: 1;
+    }
+    .schedule-title h3 {
+        margin: 0;
+        font-size: 18px;
+        font-weight: 700;
+        color: var(--text-primary, #e8eaf6);
+    }
+    .schedule-title p {
+        margin: 2px 0 0;
+        font-size: 12.5px;
+        color: var(--text-muted, #9e9eb5);
+    }
+
+    .schedule-controls {
+        display: flex;
+        align-items: flex-end;
+        gap: 14px;
+        flex-wrap: wrap;
+    }
+    .ctrl-group {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+    .ctrl-group label {
+        font-size: 11.5px;
+        font-weight: 700;
+        color: var(--text-muted, #9e9eb5);
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+    .ctrl-group select,
+    .ctrl-group input[type="date"] {
+        padding: 9px 13px;
+        border-radius: 9px;
+        border: 1px solid rgba(108,99,255,0.25);
+        background: rgba(20,20,45,0.7);
+        color: var(--text-primary, #e8eaf6);
+        font-size: 13.5px;
+        font-family: inherit;
+        min-width: 200px;
+        outline: none;
+        transition: border-color 0.2s;
+    }
+    .ctrl-group select:focus,
+    .ctrl-group input[type="date"]:focus {
+        border-color: #6c63ff;
+    }
+    .btn-refresh {
+        padding: 9px 20px;
+        border-radius: 9px;
+        border: 1px solid rgba(108,99,255,0.4);
+        background: linear-gradient(135deg, rgba(108,99,255,0.2), rgba(0,212,255,0.15));
+        color: #a5a0ff;
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.2s;
+        align-self: flex-end;
+    }
+    .btn-refresh:hover:not(:disabled) {
+        background: linear-gradient(135deg, rgba(108,99,255,0.45), rgba(0,212,255,0.3));
+        color: #fff;
+        border-color: #6c63ff;
+    }
+    .btn-refresh:disabled {
+        opacity: 0.4;
+        cursor: not-allowed;
+    }
+
+    /* ── Schedule Body ─────────────────────────────────────────────────────── */
+    .schedule-body {
+        padding: 20px 28px 24px;
+    }
+
+    .slot-legend {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        margin-bottom: 16px;
+        flex-wrap: wrap;
+    }
+    .legend-item {
+        font-size: 12.5px;
+        font-weight: 600;
+        color: var(--text-muted, #9e9eb5);
+    }
+    .legend-tip {
+        font-size: 11.5px;
+        color: rgba(158,158,181,0.55);
+        font-style: italic;
+        margin-left: auto;
+    }
+
+    /* ── Slot Grid ─────────────────────────────────────────────────────────── */
+    .slots-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 8px;
+    }
+
+    .slot-summary {
+        grid-column: 1 / -1;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 4px;
+    }
+    .sum-badge {
+        padding: 4px 14px;
+        border-radius: 20px;
+        font-size: 12.5px;
+        font-weight: 700;
+    }
+    .booked-sum { background: rgba(239,68,68,0.15); color: #f87171; border: 1px solid rgba(239,68,68,0.3); }
+    .free-sum   { background: rgba(34,197,94,0.12); color: #4ade80; border: 1px solid rgba(34,197,94,0.3); }
+    .sum-total  { font-size: 12px; color: var(--text-muted, #9e9eb5); }
+
+    .slot-row {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 10px 14px;
+        border-radius: 10px;
+        border: 1px solid transparent;
+        transition: all 0.18s ease;
+        position: relative;
+    }
+    .slot-row.free {
+        background: rgba(34,197,94,0.05);
+        border-color: rgba(34,197,94,0.12);
+    }
+    .slot-row.booked {
+        background: rgba(239,68,68,0.07);
+        border-color: rgba(239,68,68,0.18);
+        cursor: pointer;
+    }
+    .slot-row.booked:hover {
+        background: rgba(239,68,68,0.14);
+        border-color: rgba(239,68,68,0.35);
+        transform: translateX(2px);
+    }
+    .slot-row.free:hover {
+        background: rgba(34,197,94,0.10);
+    }
+
+    .slot-time .time-label {
+        font-size: 12.5px;
+        font-weight: 700;
+        color: var(--text-muted, #9e9eb5);
+        white-space: nowrap;
+        min-width: 60px;
+        display: block;
+    }
+
+    .slot-pill {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 5px 12px;
+        border-radius: 20px;
+        font-size: 13px;
+        font-weight: 600;
+        flex: 1;
+    }
+    .free-pill   { background: rgba(34,197,94,0.10);  color: #4ade80; }
+    .booked-pill { background: rgba(239,68,68,0.12);  color: #fca5a5; }
+
+    .slot-dot {
+        width: 7px; height: 7px;
+        border-radius: 50%;
+        flex-shrink: 0;
+    }
+    .free-dot   { background: #4ade80; box-shadow: 0 0 6px rgba(74,222,128,0.6); }
+    .booked-dot { background: #f87171; box-shadow: 0 0 6px rgba(248,113,113,0.6); }
+
+    .slot-patient {
+        flex: 1;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        font-size: 13px;
+    }
+
+    .slot-appt-status {
+        font-size: 10.5px;
+        font-weight: 800;
+        padding: 2px 8px;
+        border-radius: 10px;
+        flex-shrink: 0;
+        text-transform: uppercase;
+        letter-spacing: 0.4px;
+    }
+    .status-pending   { background: rgba(251,191,36,0.2);  color: #fbbf24; }
+    .status-confirmed { background: rgba(59,130,246,0.2);  color: #60a5fa; }
+    .status-completed { background: rgba(34,197,94,0.2);   color: #4ade80; }
+
+    .slot-click-hint {
+        font-size: 11px;
+        color: rgba(239,68,68,0.5);
+        flex-shrink: 0;
+        transition: color 0.15s;
+    }
+    .slot-row.booked:hover .slot-click-hint { color: #f87171; }
+
+    /* ── Skeleton Loader ───────────────────────────────────────────────────── */
+    .slot-row.skeleton {
+        background: rgba(255,255,255,0.03);
+        border-color: rgba(255,255,255,0.05);
+        pointer-events: none;
+    }
+    .skeleton-bar {
+        height: 18px;
+        border-radius: 6px;
+        background: linear-gradient(90deg,
+            rgba(108,99,255,0.08) 25%,
+            rgba(108,99,255,0.18) 50%,
+            rgba(108,99,255,0.08) 75%);
+        background-size: 200% 100%;
+        animation: shimmer 1.4s infinite;
+    }
+    @keyframes shimmer {
+        0%   { background-position: 200% 0; }
+        100% { background-position: -200% 0; }
+    }
+
+    /* ── States ────────────────────────────────────────────────────────────── */
+    .slot-placeholder, .slot-closed-msg, .slot-error {
+        grid-column: 1 / -1;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 32px 20px;
+        text-align: center;
+        color: var(--text-muted, #9e9eb5);
+        gap: 8px;
+    }
+    .slot-closed-msg .closed-icon { font-size: 36px; margin-bottom: 4px; }
+    .slot-closed-msg strong { font-size: 16px; color: var(--text-primary, #e8eaf6); }
+    .slot-closed-msg p { font-size: 13px; margin: 0; }
+    .placeholder-icon { font-size: 36px; margin-bottom: 6px; opacity: 0.5; }
+    .slot-error { color: #f87171; }
+</style>
+
+</body>
+</html>
